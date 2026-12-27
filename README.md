@@ -1,6 +1,6 @@
-# Small Brain, Big Reasoning (Innov-AI-tion 2027)
+# Small Brain, Big Reasoning (Innov-AI-thon 2027)
 
-Team: **[TEAM NAME]**. Members: **[NAMES, COLLEGE]**
+Team: **[VOID]**. Members: **[NAMES: Salma, Gaurav, Shilpa, COLLEGE: KITSW]**
 
 ## Approach
 LoRA fine-tuning of Qwen3-1.7B (rank 16, alpha 32) on 2,000 of the provided training puzzles and their
