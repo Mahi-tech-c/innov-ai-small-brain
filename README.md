@@ -20,6 +20,29 @@ Inference uses the starter kit's `solve.py`: one greedy generation per puzzle, n
   `4c360a5a4ef03bb28e3ba8914e9093262e8dfa188c1e09f57fa0992bd52dce4d`
 - All weight hashes: `run_info.json`
 
+## Setup
+Requires Python 3.13 and a GPU (tested on a Tesla T4). Commands are for Linux or Colab.
+
+```bash
+git clone https://github.com/Mahi-tech-c/innov-ai-small-brain
+cd innov-ai-small-brain
+pip install torch==2.14.1 transformers==5.24.1 peft==0.22.0 accelerate==1.16.0 huggingface_hub
+unzip data/train.zip.zip -d data
+```
+
+## Download weights
+While the weights repo is private, first set a Hugging Face token with read access:
+
+```bash
+export HF_TOKEN=your_token_here
+```
+
+Then download:
+
+```bash
+hf download salma-tech/innov-ai-weights --revision 6ffd25357b80c8c70c2487bab7f6af765dce16bc --local-dir weights
+```
+
 ## Reproduce
 Trained on Google Colab (1 x Tesla T4), 814 s wall time, 0.23 GPU hours.
 It has not been re-run on Kaggle. Library versions are in `logs/train_config.json`.
